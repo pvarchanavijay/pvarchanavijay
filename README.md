@@ -116,8 +116,8 @@ Contributed to the Fair-Code open-source project.
 </p>
 
 
-## 📈 Contribution Activity
+## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pvarchanavijay&bg_color=ffffff&color=333333&line=0e75b6&point=1e90ff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://raw.githubusercontent.com/pvarchanavijay/pvarchanavijay/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
 </p>
