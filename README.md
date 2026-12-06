@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="P V Archana Vijay - Aspiring AI/ML Engineer">
+</p>
+
 # 👋 Hi, I'm P V Archana Vijay!
 
 ### Aspiring AI/ML Engineer | MCA Graduate
