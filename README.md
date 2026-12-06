@@ -45,7 +45,7 @@ I enjoy building practical applications, learning emerging technologies and cont
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. Voice-Driven Natural Language to SQL Query Generation
 
@@ -72,3 +72,18 @@ A web-based club management application designed to simplify member registration
 
 **Technologies:** PHP, MySQL, JavaScript, AJAX, HTML, CSS.
 
+
+---
+
+## 🌟 Open Source Contributions
+
+### Fair-Code
+
+Contributed to the Fair-Code open-source project.
+
+- Resolved an issue related to pending issue closures in draft metrics reporting.
+- Improved the `draft_metrics_row.py` script.
+- Added and updated unit tests to verify the changes.
+- Successfully merged Pull Request [#1310](https://github.com/yakew7/Fair-Code/pull/1310).
+
+**Technologies:** Python, Git, GitHub, Pytest.
