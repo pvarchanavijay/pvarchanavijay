@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="assets/github-banner.png" width="100%" alt="P V Archana Vijay - Aspiring AI/ML Engineer">
 </p>
@@ -6,94 +7,138 @@
 
 ### Aspiring AI/ML Engineer | MCA Graduate
 
-I'm an MCA graduate from Mar Athanasius College of Engineering with a strong academic background and an interest in Artificial Intelligence and Machine Learning.
+MCA graduate from Mar Athanasius College of Engineering with a CGPA of 9.59 and an interest in Artificial Intelligence and Machine Learning.
 
-I'm passionate about exploring Machine Learning, Deep Learning, Natural Language Processing, Generative AI and Large Language Models.
-
-I enjoy building practical applications, learning emerging technologies and contributing to open-source projects.
+Interested in Machine Learning, Deep Learning, Natural Language Processing, Computer Vision and Generative AI. I enjoy building practical applications, exploring emerging technologies and contributing to open-source projects.
 
 ---
 
 ## 🛠️ Technical Skills
 
 **Programming Languages**
-- Python
-- Java
-- SQL
-- C/C++
+- Python, Java, C, C++, JavaScript
 
 **AI & Machine Learning**
-- Machine Learning
-- Deep Learning
-- Natural Language Processing (NLP)
-- Generative AI
-- Large Language Models (LLMs)
+- Machine Learning, Deep Learning, NLP
+- Computer Vision, Transformers, Large Language Models
+- Generative AI, RAG, Vector Databases
 
-**Frameworks & Libraries**
-- PyTorch
-- TensorFlow
-- Hugging Face
-- Django
+**ML Libraries & Frameworks**
+- PyTorch, TensorFlow, Keras, scikit-learn
+- Hugging Face Transformers, NumPy, Pandas, Matplotlib
 
-**Databases**
-- MySQL
-- SQLite
-- MariaDB
+**Backend & Databases**
+- FastAPI, Flask, Django
+- MySQL, SQLite, REST APIs
 
 **Tools & Technologies**
-- Git
-- GitHub
-- VS Code
-- REST APIs
-
+- Git, GitHub, GitLab, Google Colab
+- Web Speech API, HTML, CSS, React
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### 1. Voice-Driven Natural Language to SQL Query Generation
+### 1. SayQL – Audio-Based Text-to-SQL Converter
 
 An AI-powered application that converts voice-based natural language questions into executable SQL queries.
 
-**Key Features:**
+**Key Features**
 - Voice input using the Web Speech API.
-- Fine-tuned T5 Transformer for natural language to SQL generation.
-- DeepSeek Coder fallback for handling invalid or unsuccessful SQL generation.
+- Fine-tuned T5 Transformer for natural language-to-SQL generation.
+- DeepSeek Coder fallback for handling invalid SQL generation.
 - SQLite database integration for query execution.
-- Support for SQL operations and database interaction.
+- Supports multiple SQL query scenarios.
 
-**Technologies:** Python, PyTorch, Hugging Face, T5, DeepSeek Coder, SQLite, JavaScript.
+**Model Evaluation**
+- 81.9% Exact Match Accuracy.
+- 80% Execution Accuracy.
 
-### 2. Knights Club – Intelligent Club Management System
+**Technologies:** Python, FastAPI, PyTorch, Hugging Face, T5, DeepSeek Coder, SQLite, Web Speech API.
 
-A web-based club management application designed to simplify member registration, event scheduling and record management.
+### 2. Face Mate – ML-Based Smart Attendance System
 
-**Key Features:**
+An automated attendance system using face recognition to simplify student attendance management.
+
+**Key Features**
+- Face recognition-based attendance tracking.
+- Automated attendance logging.
+- MySQL integration for real-time attendance storage.
+- Tested across 100+ student records.
+
+**Technologies:** Python, Flask, MySQL, LBPH Face Recognition.
+
+### 3. Knights Club – Intelligent Club Management System
+
+A web-based application designed to simplify club administration and event management.
+
+**Key Features**
 - Member registration and management.
 - Event scheduling.
-- Centralized record management.
-- Interactive user interface.
+- Centralized and searchable record management.
+- Automated event-management workflows.
 
-**Technologies:** PHP, MySQL, JavaScript, AJAX, HTML, CSS.
+**Technologies:** PHP, MySQL, AJAX, HTML5, CSS3, JavaScript.
 
+---
+
+## 💼 Work Experience
+
+**Web Development Intern – BI Enterprises**
+
+*June 2025 – July 2025*
+
+- Developed a responsive Django-based real-estate room rental application.
+- Built 10+ reusable UI components using HTML, CSS, Bootstrap and jQuery.
+- Executed 20+ functional, performance and UX test scenarios.
+- Resolved 15+ issues to improve application stability.
+- Collaborated with a 5-member team using GitLab and Agile workflows.
 
 ---
 
 ## 🌟 Open Source Contributions
 
-### Fair-Code
+**Fair-Code**
 
-Contributed to the Fair-Code open-source project.
-
-- Resolved an issue related to pending issue closures in draft metrics reporting.
+- Resolved Issue #1304 related to pending issue closures in draft metrics reporting.
 - Improved the `draft_metrics_row.py` script.
-- Added and updated unit tests to verify the changes.
-- Successfully merged Pull Request [#1310](https://github.com/yakew7/Fair-Code/pull/1310).
+- Added regression tests to validate the changes.
+- Successfully contributed [Pull Request #1310](https://github.com/yakew7/Fair-Code/pull/1310), which was reviewed and merged.
 
 **Technologies:** Python, Git, GitHub, Pytest.
 
 ---
 
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**  
+Mar Athanasius College of Engineering (Autonomous)  
+CGPA: 9.59 | 2024 – 2026
+
+**Bachelor of Computer Applications (BCA)**  
+Baselios Paulose II Catholicose College, Piravom  
+CGPA: 8.9 | 2021 – 2024
+
+---
+
+## 📜 Certifications
+
+- Cloud Computing – NPTEL (Elite)
+- AI Builder Lab – Google for Developers
+- Prompt Engineering – Accelerate-X
+- Core Python & Data Science – Chinmaya College
+
+---
+
+## 🏆 Research & Achievements
+
+- Presented research on ML-Based Hair Fall Detection at the National Conference on Big Data Analysis, MES College Marampally.
+- Presented a research paper at NCE3 2026, MACE Kothamangalam.
+- Top Scorer in Post Graduation (MCA).
+- Best Outgoing Student Runner-Up Award – MCA Programme.
+- Participant, Flipkart GRiD 7.0 National Level Hackathon.
+
+---
 
 ## 📊 GitHub Statistics
 
@@ -102,7 +147,15 @@ Contributed to the Fair-Code open-source project.
   <img src="profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
 
+---
 
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pvarchanavijay/pvarchanavijay/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+</p>
+
+---
 
 ## 🤝 Connect With Me
 
@@ -113,11 +166,4 @@ Contributed to the Fair-Code open-source project.
   <a href="mailto:pvarchanavijay@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
-</p>
-
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pvarchanavijay/pvarchanavijay/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
 </p>
