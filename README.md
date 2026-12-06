@@ -41,3 +41,34 @@ I enjoy building practical applications, learning emerging technologies and cont
 - GitHub
 - VS Code
 - REST APIs
+
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Voice-Driven Natural Language to SQL Query Generation
+
+An AI-powered application that converts voice-based natural language questions into executable SQL queries.
+
+**Key Features:**
+- Voice input using the Web Speech API.
+- Fine-tuned T5 Transformer for natural language to SQL generation.
+- DeepSeek Coder fallback for handling invalid or unsuccessful SQL generation.
+- SQLite database integration for query execution.
+- Support for SQL operations and database interaction.
+
+**Technologies:** Python, PyTorch, Hugging Face, T5, DeepSeek Coder, SQLite, JavaScript.
+
+### 2. Knights Club – Intelligent Club Management System
+
+A web-based club management application designed to simplify member registration, event scheduling and record management.
+
+**Key Features:**
+- Member registration and management.
+- Event scheduling.
+- Centralized record management.
+- Interactive user interface.
+
+**Technologies:** PHP, MySQL, JavaScript, AJAX, HTML, CSS.
+
