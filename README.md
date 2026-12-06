@@ -114,3 +114,10 @@ Contributed to the Fair-Code open-source project.
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </p>
+
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pvarchanavijay&theme=github-compact&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
