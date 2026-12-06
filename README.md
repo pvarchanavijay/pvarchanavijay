@@ -89,9 +89,3 @@ Contributed to the Fair-Code open-source project.
 **Technologies:** Python, Git, GitHub, Pytest.
 
 ---
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pvarchanavijay&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pvarchanavijay&layout=compact&theme=transparent)
