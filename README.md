@@ -89,3 +89,11 @@ Contributed to the Fair-Code open-source project.
 **Technologies:** Python, Git, GitHub, Pytest.
 
 ---
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="profile/stats.svg" height="180" alt="GitHub Stats" />
+  <img src="profile/top-langs.svg" height="180" alt="Top Languages" />
+</p>
