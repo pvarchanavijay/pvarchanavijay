@@ -97,3 +97,15 @@ Contributed to the Fair-Code open-source project.
   <img src="profile/stats.svg" height="180" alt="GitHub Stats" />
   <img src="profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
+
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/p-v-archana-vijay-5782a2292/)" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:pvarchanavijay@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
