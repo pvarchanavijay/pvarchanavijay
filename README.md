@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Archana Vijay!
+# 👋 Hi, I'm P V Archana Vijay!
 
 ### Aspiring AI/ML Engineer | MCA Graduate
 
