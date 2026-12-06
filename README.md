@@ -87,3 +87,11 @@ Contributed to the Fair-Code open-source project.
 - Successfully merged Pull Request [#1310](https://github.com/yakew7/Fair-Code/pull/1310).
 
 **Technologies:** Python, Git, GitHub, Pytest.
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pvarchanavijay&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pvarchanavijay&layout=compact&theme=transparent)
