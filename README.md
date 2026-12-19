@@ -68,7 +68,23 @@ An automated attendance system using face recognition to simplify student attend
 
 **Technologies:** Python, Flask, MySQL, LBPH Face Recognition.
 
-### 3. Knights Club – Intelligent Club Management System
+
+### 3. Trusted Health Information & Public Healthcare Navigator
+
+A bilingual AI-powered healthcare assistant using Retrieval-Augmented Generation (RAG) to provide reliable health information and government healthcare scheme guidance.
+
+**Key Features**
+- Bilingual healthcare assistance in English and Hindi.
+- RAG-based information retrieval using trusted sources (WHO, MoHFW, NHA).
+- LangGraph-based workflow with conditional routing.
+- Emergency handling and safety mechanisms to avoid unsupported medical diagnoses.
+- Government healthcare scheme eligibility guidance, including Ayushman Bharat.
+- Source-cited responses for reliable information.
+- Evaluated using 85 test cases covering safety, accuracy, and bilingual responses.
+
+**Technologies:** Python, LangChain, LangGraph, RAG, ChromaDB, Ollama, Streamlit.
+
+### 4. Knights Club – Intelligent Club Management System
 
 A web-based application designed to simplify club administration and event management.
 
